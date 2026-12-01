@@ -87,7 +87,3 @@ function playGame() {
         console.log(`Draw!! ${humanScore} - ${computerScore}`);
     }
 }
-    
-
-// play the game (call the function)
-playGame();
