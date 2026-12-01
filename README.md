@@ -22,6 +22,8 @@ A Rock Paper Scissors game built as part of the [The Odin Project](https://www.t
 - Event delegation
 - Styling and laying out a webpage using CSS flexbox
 
+Live: https://ptd13.github.io/rock-paper-scissors/
+
 # How to play:
 1. Open the game in the browser
 2. Click Rock, Paper or Scissors to make your choice
